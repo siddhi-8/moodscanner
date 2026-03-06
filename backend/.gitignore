@@ -1,0 +1,7 @@
+# .gitignore (Backend)
+__pycache__/
+venv/
+.env
+.DS_Store
+*.pyc
+*.sqlite3
